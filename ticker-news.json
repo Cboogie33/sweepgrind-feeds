@@ -1,190 +1,240 @@
 {
- "generated": "2026-08-06T12:26:01.544879+00:00",
+ "generated": "2026-12-05T16:35:36.950847+00:00",
  "items": [
   {
-   "ts": "2026-08-06T11:15:12+00:00",
+   "ts": "2026-12-05T16:32:39+00:00",
+   "tag": "NEWS",
+   "text": "NFL: Jaguars sign safety Jessie Bates to 3-year, $66M extension",
+   "url": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension"
+  },
+  {
+   "ts": "2026-12-05T16:20:52+00:00",
+   "tag": "NEWS",
+   "text": "CFB: Heartbreak! Georgia student doinks $1 million kick attempt off crossbar",
+   "url": "https://www.espn.com/video/clip/_/id/50692564/heartbreak-georgia-student-doinks-1-million-kick-attempt-crossbar"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "LINE MOVE",
+   "text": "NBA Boston Celtics@Detroit Pistons: Boston Celtics -170 to -210 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T15:59:39+00:00",
+   "tag": "NEWS",
+   "text": "Toledo and Buffalo battle it out for the MAC Championship\ud83c\udf7f (@CFBPlayoff)"
+  },
+  {
+   "ts": "2026-12-05T15:53:12+00:00",
+   "tag": "NEWS",
+   "text": "CFB: Texas' Colin Simmons ready for full workload vs. Georgia, sources say",
+   "url": "https://www.espn.com/college-football/story/_/id/50692353/sources-texas-colin-simmons-set-play-sec-title-game"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "TOTAL MOVE",
+   "text": "NBA Boston Celtics@Detroit Pistons: total 206 to 208 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T15:34:00+00:00",
+   "tag": "NEWS",
+   "text": "Bengals vs. Browns weather forecast: Cleveland expected to play in the rain again (@DawgsByNature)"
+  },
+  {
+   "ts": "2026-12-05T15:19:44+00:00",
+   "tag": "NEWS",
+   "text": "RT @Jitterbug239: Congrats big bruh @julius_jones_ signed to @NDFootball today. Im a hold up the STAndard here for you while u gone. Apprec\u2026 (@JamesWalkerNFL)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "LINE MOVE",
+   "text": "NHL Toronto Maple Leafs@Carolina Hurricanes: Toronto Maple Leafs +240 to +230 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T15:05:43+00:00",
+   "tag": "NEWS",
+   "text": "RT @PeteThamel: Here\u2019s our injury update for championship Saturday. Nate Frazier will be a game-time decision. Colin Simmons is back and\u2026 (@McClain_on_NFL)"
+  },
+  {
+   "ts": "2026-12-05T15:02:13+00:00",
+   "tag": "NEWS",
+   "text": "CFB: Texas Tech takes Utah 'down to the wire,' confident top-8 CFP seed awaits",
+   "url": "https://www.espn.com/college-football/story/_/id/50690422/texas-tech-confident-top-8-cfp-seed-awaits-loss-utah"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "LINE MOVE",
+   "text": "NHL Tampa Bay Lightning@Ottawa Senators: Ottawa Senators -122 to -132 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T15:01:37+00:00",
+   "tag": "NEWS",
+   "text": "CFB: Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
+   "url": "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech"
+  },
+  {
+   "ts": "2026-12-05T14:57:21+00:00",
+   "tag": "NEWS",
+   "text": "RT @On3: REPORT: North Carolina's Bill Belichick has received interest from multiple NFL teams about a possible return to pro football, per\u2026 (@McClain_on_NFL)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "TOTAL MOVE",
+   "text": "NHL Tampa Bay Lightning@Ottawa Senators: total 6 to 5.5 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T14:56:25+00:00",
+   "tag": "NEWS",
+   "text": "RT @AaronWilson_NFL: New @YouTubeCreators #Texans video: Marvin Harrison Jr update and other injury, lineup news for #Steelers game on @SN\u2026 (@AaronWilson_NFL)"
+  },
+  {
+   "ts": "2026-12-05T14:43:37+00:00",
+   "tag": "NEWS",
+   "text": "Source confirms #Jaguars have agreed to three-year contract extension with S Jessie Bates, scheduled to be free agent in March. Jags follow the path... (@ryanohalloran)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "LINE MOVE",
+   "text": "NHL Dallas Stars@Vancouver Canucks: Dallas Stars -340 to -375 (DraftKings)"
+  },
+  {
+   "ts": "2026-12-05T14:35:52+00:00",
+   "tag": "NEWS",
+   "text": "RT @colton_pouncy: As he returns to Georgia for his first NFL game in his home state, amid one of the greatest individual seasons in NFL hi\u2026 (@danpompei)"
+  },
+  {
+   "ts": "2026-12-05T14:32:22+00:00",
+   "tag": "NEWS",
+   "text": "Giants Mailbag: Has Malik Nabers Lost a Step After Knee Surgery? (@Patricia_Traina)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "TOTAL MOVE",
+   "text": "NFL Jacksonville Jaguars@Chicago Bears: total 44 to 43 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T14:32:00+00:00",
+   "tag": "NEWS",
+   "text": "Brock Purdy reveals injury details, recovery process ahead of Giants game (@NinersNation)"
+  },
+  {
+   "ts": "2026-12-05T14:30:00+00:00",
+   "tag": "NEWS",
+   "text": "TOP ACC CHAMPIONSHIP PICK w/ @BradPowers7 \ud83d\udea8 Tap to tail \ud83d\udc49 \ud83d\udde3\ufe0f \"My numbers make this total 60. The 3.5-point disparity is the largest for any side or... (@Covers)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "TOTAL MOVE",
+   "text": "NFL Miami Dolphins@Denver Broncos: total 36 to 36.5 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T14:28:17+00:00",
+   "tag": "NEWS",
+   "text": "Will the Milton Magic continue? - More on the Jalen Hurts investigation - The health of Saquon Barkley/DeVonta Smith - Concern about defense? - What... (@ZBerm)"
+  },
+  {
+   "ts": "2026-12-05T14:10:23+00:00",
+   "tag": "NEWS",
+   "text": "RT @JacobsBen: \ud83d\udea8 BREAKING: The Premier League now say Manchester United vs. Coventry is officially \u201cdelayed\u201d (@MasterTes)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "TOTAL MOVE",
+   "text": "NFL Houston Texans@Pittsburgh Steelers: total 37 to 36.5 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T13:55:00+00:00",
+   "tag": "NEWS",
+   "text": "New York tabloids painting Giants as an injury mess for Sunday matinee vs NFC-leading 49ers #EastCoastElectricalSubstation (@CamInman)"
+  },
+  {
+   "ts": "2026-12-05T13:41:28+00:00",
+   "tag": "NEWS",
+   "text": "RT @YahooSports: Pour one out for the SEC Championship that changed college football \ud83d\udc4f More from @DanWolken on the 35th and final SEC tit\u2026 (@DanWolken)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "TOTAL MOVE",
+   "text": "CFB Wake Forest@Miami Florida: total 57.5 to 59 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T13:37:38+00:00",
+   "tag": "NEWS",
+   "text": "RT @Mr_Fireside: Tracy Chapman wrote \u201cFast Car\u201d in 1986 and released it in April 1988. Almost nobody cared. Then, on June 11, 1988, an une\u2026 (@RCummingsFHCN)"
+  },
+  {
+   "ts": "2026-12-05T13:33:38+00:00",
+   "tag": "NEWS",
+   "text": "RT @nypostsports: Jaxson Dart already ramping up for Giants , two months removed from MCL surgery (@NYPost_Schwartz)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "TOTAL MOVE",
+   "text": "CFB Toledo@Buffalo: total 49 to 49.5 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T13:32:39+00:00",
+   "tag": "NEWS",
+   "text": "RT @nypostsports: The back page: PAIN BY NUMBERS Giants head into 49ers battle with injury concerns for key players Read more: (@NYPost_Schwartz)"
+  },
+  {
+   "ts": "2026-12-05T13:30:33+00:00",
+   "tag": "NEWS",
+   "text": "RT @KBowen1070: Examining the return to football for Anthony Richardson: -Is it sustainable? -What it means for 2027? -Why didn't the\u2026 (@KBowen1070)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "LINE MOVE",
+   "text": "CFB North Dakota@Mercer: North Dakota -285 to -270 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T13:29:06+00:00",
+   "tag": "NEWS",
+   "text": "MLB: Deliberations to resume Monday in Clase-Ortiz betting trial",
+   "url": "https://www.espn.com/mlb/story/_/id/50679767/clase-ortiz-betting-trial-no-verdict-impasse-resume"
+  },
+  {
+   "ts": "2026-12-05T13:11:58+00:00",
+   "tag": "NEWS",
+   "text": "NFL Weather updates through kickoff available for free on (@KevinRothWx)"
+  },
+  {
+   "ts": "2026-12-05T11:35:34",
+   "tag": "TOTAL MOVE",
+   "text": "CFB North Dakota@Mercer: total 55.5 to 54 (BetOnline)"
+  },
+  {
+   "ts": "2026-12-05T12:56:45+00:00",
    "tag": "INJURY",
-   "text": "MLB: Fantasy baseball: Injury woes in Ohio and more news for Thursday"
+   "text": "NFL: Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
+   "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan"
   },
   {
-   "ts": "2026-08-06T11:14:09+00:00",
-   "tag": "NEWS",
-   "text": "MLB: MLB betting tips for Thursday: Can Abbott and Reds get back in playoff hunt?"
-  },
-  {
-   "ts": "2026-08-06T10:50:07+00:00",
-   "tag": "NEWS",
-   "text": "WNBA: 2026 WNBA playoff picture: How six teams can clinch the final berth"
-  },
-  {
-   "ts": "2026-08-06T10:41:04+00:00",
-   "tag": "NEWS",
-   "text": "MLB: MLB execs on 2026 trade deadline deals: Skubal, Rutschman, more"
-  },
-  {
-   "ts": "2026-08-06T08:25:55",
-   "tag": "LINE MOVE",
-   "text": "MLB LAA@BAL: LAA +149 to +172 (BetOnline)"
-  },
-  {
-   "ts": "2026-08-06T08:25:55",
-   "tag": "LINE MOVE",
-   "text": "MLB NYM@CLE: NYM -110 to +105 (BetOnline)"
-  },
-  {
-   "ts": "2026-08-06T08:25:55",
-   "tag": "TOTAL MOVE",
-   "text": "MLB TOR@CHC: total 109 to 7.5 (BetOnline)"
-  },
-  {
-   "ts": "2026-08-06T08:25:55",
-   "tag": "TOTAL MOVE",
-   "text": "MLB WSH@PHI: total 8.5 to 9 (BetOnline)"
-  },
-  {
-   "ts": "2026-08-06T08:03:06",
-   "tag": "LINE MOVE",
-   "text": "WNBA Toronto Tempo@Portland Fire: Toronto Tempo +105 to +125 (Circa)"
-  },
-  {
-   "ts": "2026-08-06T08:03:06",
-   "tag": "TOTAL MOVE",
-   "text": "WNBA Toronto Tempo@Portland Fire: total 188 to 187.5 (Circa)"
-  },
-  {
-   "ts": "2026-08-06T07:56:10",
-   "tag": "LINE MOVE",
-   "text": "WNBA Los Angeles Sparks@Minnesota Lynx: Los Angeles Sparks +875 to +800 (BetMGM)"
-  },
-  {
-   "ts": "2026-08-06T07:56:10",
-   "tag": "TOTAL MOVE",
-   "text": "WNBA Los Angeles Sparks@Minnesota Lynx: total 189.5 to 188.5 (BetMGM)"
-  },
-  {
-   "ts": "2026-08-06T07:25:50",
-   "tag": "LINE MOVE",
-   "text": "WNBA Las Vegas Aces@Indiana Fever: Las Vegas Aces +100 to -115 (Circa)"
-  },
-  {
-   "ts": "2026-08-06T07:25:50",
-   "tag": "TOTAL MOVE",
-   "text": "WNBA Las Vegas Aces@Indiana Fever: total 196 to 195 (Circa)"
-  },
-  {
-   "ts": "2026-08-06T06:09:52+00:00",
-   "tag": "NEWS",
-   "text": "WNBA: Howard leads Atlanta against Washington after 23-point performance"
-  },
-  {
-   "ts": "2026-08-06T06:09:48+00:00",
-   "tag": "NEWS",
-   "text": "WNBA: Connecticut faces Phoenix, aims to break 5-game slide"
-  },
-  {
-   "ts": "2026-08-06T05:51:02+00:00",
+   "ts": "2026-12-05T11:00:10+00:00",
    "tag": "INJURY",
-   "text": "MLB: Jefry Yan has high-flying celebration after striking out 1st batter"
+   "text": "NFL: Bengals' Joe Burrow navigates ankle injury like wily vet",
+   "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle"
   },
   {
-   "ts": "2026-08-06T01:40:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Rodr\u00edguez and Emerson hit HRs, Woo pitches 7 scoreless innings as Mariners beat Tigers 4-2"
+   "ts": "2026-12-05T11:35:34",
+   "tag": "LINE MOVE",
+   "text": "CFB Tennessee Tech@Youngstown State: Tennessee Tech +325 to +360 (BetOnline)"
   },
   {
-   "ts": "2026-08-06T01:40:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Bratt Ks 9 in 7 1-hit innings for 1st win in majors, helping Diamondbacks rout Padres 10-4"
+   "ts": "2026-12-05T11:00:08+00:00",
+   "tag": "NEWS",
+   "text": "NFL: Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
+   "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry"
   },
   {
-   "ts": "2026-08-06T01:00:00+00:00",
-   "tag": "FINAL",
-   "text": "WNBA: Final: Los Angeles Sparks 88, Chicago Sky 95"
+   "ts": "2026-12-05T11:00:02+00:00",
+   "tag": "NEWS",
+   "text": "NFL: Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots",
+   "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving"
   },
   {
-   "ts": "2026-08-06T00:24:31-05:00",
-   "tag": "DROP",
-   "text": "Spinpals: 25 free SC"
-  },
-  {
-   "ts": "2026-08-05T23:40:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Massey leads off 7th with go-ahead HR, Cameron has 9 Ks as Royals beat Twins 2-1"
-  },
-  {
-   "ts": "2026-08-05T23:30:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Harrison Ks the final 8 batters he faces, the Brewers beat the Pirates 4-2"
-  },
-  {
-   "ts": "2026-08-05T23:30:00+00:00",
-   "tag": "FINAL",
-   "text": "WNBA: Final: Dallas Wings 92, Washington Mystics 96"
-  },
-  {
-   "ts": "2026-08-05T23:15:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Elder leads the 1st-place Braves to their 7th win in a row, 4-1 over the Marlins"
-  },
-  {
-   "ts": "2026-08-05T23:10:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Abreu homers again, Gray gets 14th victory as Red Sox beat White Sox 4-0 for 7th straight win"
-  },
-  {
-   "ts": "2026-08-05T23:05:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Wetherholt and Pallante lead Cardinals to 3-1 victory over punchless Yankees"
-  },
-  {
-   "ts": "2026-08-05T23:05:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Abrams hits tiebreaking triple in 11th and pitcher Mikolas drives in run as Nats beat Phils 10-4"
-  },
-  {
-   "ts": "2026-08-05T23:00:00+00:00",
-   "tag": "FINAL",
-   "text": "WNBA: Final: Phoenix Mercury 82, Atlanta Dream 96"
-  },
-  {
-   "ts": "2026-08-05T23:00:00+00:00",
-   "tag": "FINAL",
-   "text": "WNBA: Final: Seattle Storm 86, New York Liberty 92"
-  },
-  {
-   "ts": "2026-08-05T22:40:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Final: Athletics 2, Cincinnati Reds 3"
-  },
-  {
-   "ts": "2026-08-05T22:40:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Bo Bichette drives in run in 10th inning in the Mets' 6-5 win over the Guardians"
-  },
-  {
-   "ts": "2026-08-05T22:35:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: O'Neill and Mayo hit back-to-back HRs, Taveras also goes deep as Orioles beat Angels 5-2"
-  },
-  {
-   "ts": "2026-08-05T19:10:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Junior Caminero homers and Victor Mesa Jr. triples twice as Rays beat Rockies 4-0 for 3-game sweep"
-  },
-  {
-   "ts": "2026-08-05T18:35:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Cody Bradford pitches 4 1/3 effective innings in first outing since 2024 as Rangers blank Giants 6-0"
-  },
-  {
-   "ts": "2026-08-05T18:20:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Crow-Armstrong goes deep twice as the Cubs sweep Ohtani and the Dodgers with a wild 7-6 win"
-  },
-  {
-   "ts": "2026-08-05T18:10:00+00:00",
-   "tag": "FINAL",
-   "text": "MLB: Ernie Clement\u2019s 10th-inning, 2-run homer lifts the Blue Jays past the Astros"
+   "ts": "2026-12-05T11:35:34",
+   "tag": "TOTAL MOVE",
+   "text": "CFB Tennessee Tech@Youngstown State: total 62 to 63.5 (BetOnline)"
   }
  ]
 }
